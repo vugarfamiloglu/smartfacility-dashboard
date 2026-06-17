@@ -1,0 +1,18 @@
+{
+  "name": "smartfacility-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "IoT facility management dashboard — Express + MQTT (aedes) + WebSocket",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "better-sqlite3": "^11.8.1",
+    "cookie": "^1.0.2",
+    "express": "^4.21.2",
+    "mqtt": "^5.10.3",
+    "ws": "^8.18.0"
+  }
+}

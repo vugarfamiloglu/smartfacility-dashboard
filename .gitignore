@@ -1,0 +1,24 @@
+# node
+node_modules/
+web/node_modules/
+npm-debug.log*
+
+# data & secrets
+data/
+.env
+*.vault-key
+
+# frontend
+*.tsbuildinfo
+# note: web/dist IS committed — Express serves it. Rebuild: cd web && npm run build
+
+# os / editor / test artifacts
+*.log
+.DS_Store
+.vscode/
+.idea/
+.playwright-mcp/
+sf-*.png
+page-*.png
+console-*.log
+cookies.txt
